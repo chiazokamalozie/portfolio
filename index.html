@@ -1,107 +1,97 @@
 <!doctype html>
 <html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chiazokam Alozie, MSc Data Analytics (Distinction). SQL, Excel, data quality and operational reporting. Based in Wellingborough, UK.">
-  <title>Chiazokam Alozie | Data Analytics Portfolio</title>
-  <style>
-    :root { color-scheme: dark; --bg:#0c1423; --panel:#131f32; --line:#2e3b50; --text:#f4f6fb; --muted:#b6c3d6; --accent:#ffcc70; }
-    * { box-sizing:border-box; }
-    body { margin:0; font:1rem/1.6 system-ui,sans-serif; color:var(--text); background:var(--bg); }
-    a { color:var(--accent); text-underline-offset:.2em; }
-    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
-    .wrap { width:min(66rem, calc(100% - 2.5rem)); margin-inline:auto; }
-    header { border-bottom:1px solid var(--line); }
-    nav, .actions { display:flex; align-items:center; flex-wrap:wrap; gap:1rem 1.5rem; }
-    nav { justify-content:space-between; padding-block:1.2rem; }
-    nav a { text-decoration:none; }
-    .name { color:var(--text); font-weight:750; }
-    .hero { padding:clamp(3rem, 9vw, 7rem) 0 clamp(3rem, 7vw, 5rem); }
-    .eyebrow, .meta { color:var(--accent); }
-    h1,h2,h3,p { margin:0; }
-    h1 { font-size:clamp(2.65rem, 8vw, 5.75rem); letter-spacing:-.06em; line-height:1.02; margin:.5rem 0 1.25rem; }
-    h2 { font-size:clamp(1.65rem, 4vw, 2.25rem); letter-spacing:-.035em; margin-bottom:1.2rem; line-height:1.2; }
-    h3 { font-size:1.16rem; line-height:1.3; }
-    .lead { max-width:41rem; font-size:clamp(1.08rem, 2vw, 1.3rem); color:var(--muted); }
-    .actions { margin-top:1.6rem; }
-    .button { background:var(--accent); color:#182030; padding:.75rem 1.12rem; border-radius:.45rem; font-weight:750; text-decoration:none; }
-    .button:hover { background:#ffdb98; }
-    .section { border-top:1px solid var(--line); padding-block:clamp(2.1rem, 5vw, 3.6rem); }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; }
-    article { min-width:0; background:var(--panel); padding:1.3rem; border:1px solid var(--line); border-radius:.6rem; }
-    article p { color:var(--muted); margin-top:.5rem; }
-    article .meta { font-size:.92rem; }
-    .featured { margin-bottom:1rem; border-left:3px solid var(--accent); }
-    .featured ul { color:var(--muted); margin:.8rem 0 0; padding-left:1.3rem; }
-    .featured li + li { margin-top:.4rem; }
-    footer p { color:var(--muted); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Chiazokam Alozie’s data analytics portfolio. Explore customs risk, customer spending, Power BI reporting and Python modelling projects.">
+<title>Chiazokam Alozie | Data Analytics Portfolio</title>
+<style>
+:root{color-scheme:light;--paper:#f5f3eb;--ink:#161426;--muted:#515065;--purple:#49229b;--line:#c9c3d4;--night:#201637;--lime:#d9ff76}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.58 system-ui,sans-serif}
+a{color:var(--purple);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible{outline:3px solid #8956ee;outline-offset:4px}
+.wrap{width:min(77rem,calc(100% - 3rem));margin-inline:auto}header{border-bottom:1px solid var(--line)}
+nav,.links,.actions,.toggle{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.4rem}nav{justify-content:space-between;padding:1.15rem 0}
+nav a{text-decoration:none;color:var(--ink)}.brand{font-weight:800;letter-spacing:-.03em}.links{font-size:.92rem}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,6rem);align-items:center;padding-block:clamp(3rem,8vw,7rem)}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{letter-spacing:-.05em;line-height:1.06}
+h1{font-size:clamp(3.1rem,7.3vw,7rem);margin:.65rem 0 1.1rem}h1 em{display:block;font-style:normal;color:var(--purple)}
+h2{font-size:clamp(2rem,5.5vw,4.4rem);margin-bottom:1.25rem}h3{font-size:clamp(1.55rem,3vw,2.3rem)}
+.mono,.tools,.bar-row output,.toggle button{font-family:ui-monospace,Consolas,monospace}.mono,.tools{font-size:.82rem}.eyebrow{color:var(--purple)}
+.lead{font-size:clamp(1.04rem,1.6vw,1.22rem);color:var(--muted);max-width:36rem}.actions{margin-top:1.5rem}
+.button{display:inline-block;background:var(--ink);color:white;text-decoration:none;padding:.75rem 1.05rem;border-radius:.3rem;font-weight:700}.button:hover{background:var(--purple)}
+.chart{color:#f7f3ff;background:var(--night);padding:clamp(1.25rem,3vw,2.25rem);position:relative;border-radius:.85rem;box-shadow:.62rem .62rem 0 #b6a0eb}
+.chart h2{font-size:clamp(1.55rem,3.2vw,2.6rem);margin:.25rem 0 .85rem;color:white}.chart .mono,.chart figcaption{color:#ddd2f3}.chart figcaption{font-size:.86rem;margin-top:1.15rem}
+.chart a{color:var(--lime)}.toggle{gap:.42rem;margin:1rem 0}.toggle[hidden]{display:none}.toggle button{background:transparent;color:inherit;border:1px solid #9885bd;border-radius:2rem;padding:.38rem .64rem;cursor:pointer;font-size:.74rem}
+.toggle button[aria-pressed=true]{color:var(--night);background:var(--lime);border-color:var(--lime)}
+.bar-row{display:grid;grid-template-columns:3.2rem minmax(0,1fr) 3.1rem;align-items:center;gap:.65rem;padding:.34rem 0;font-size:.91rem}.bar-row output{text-align:right;font-variant-numeric:tabular-nums}
+.track{height:.72rem;background:#443459;border-radius:.2rem;overflow:hidden}.fill{width:var(--width);height:100%;background:var(--lime);border-radius:inherit;transition:width 250ms ease}
+.section{padding:clamp(2.5rem,6vw,5rem) 0;border-top:1px solid var(--line);scroll-margin-top:1rem}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.case{background:#fffcf4;border:1px solid var(--line);border-top:3px solid #8b6ac9;padding:clamp(1.1rem,3vw,2rem);border-radius:.4rem;display:flex;flex-direction:column;align-items:flex-start;gap:.65rem}
+.case.featured{grid-column:1/-1;background:#e9e0ff;border-top-color:var(--purple)}.case p{color:var(--muted);max-width:65ch}.case .question{color:var(--ink);font-weight:700}.case a{margin-top:auto;padding-top:.35rem;font-weight:700}.tools{color:var(--purple)}
+.experience{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.experience h3{margin-bottom:.4rem}.experience p+p{margin-top:.65rem}.experience p,footer p{color:var(--muted)}
+.skip{position:absolute;top:.5rem;left:.5rem;background:white;padding:.5rem;transform:translateY(-200%)}.skip:focus{transform:none}
+@media(max-width:760px){.hero,.cases,.experience{grid-template-columns:1fr}.hero{gap:2.5rem}.wrap{width:calc(100% - 2rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill{transition:none}}
+</style>
 </head>
 <body>
-  <header>
-    <nav class="wrap" aria-label="Main navigation">
-      <a class="name" href="./">Chiazokam Alozie</a>
-      <div><a href="#experience">Experience</a> · <a href="#skills">Skills</a> · <a href="#contact">Contact</a></div>
-    </nav>
-  </header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="intro">
-      <p class="eyebrow">Open to data analyst roles · Wellingborough, UK</p>
-      <h1 id="intro">Data Analytics Portfolio</h1>
-      <p class="lead">I use SQL and Excel to reconcile operational records, investigate discrepancies and report findings to stakeholders. I hold an MSc in Data Analytics with Distinction.</p>
-      <div class="actions">
-        <a class="button" href="./Chiazokam-Alozie-Data-Analytics-CV.docx" download>Download Data Analytics CV</a>
-        <a href="#experience">View experience</a>
-      </div>
-    </section>
-    <section class="section" id="experience">
-      <h2>Analytics experience</h2>
-      <article class="featured">
-        <h3>Risk Manager</h3>
-        <p class="meta">Nigeria Customs Service, Abuja · Aug 2023 – Aug 2024</p>
-        <ul>
-          <li>Used SQL and Excel to reconcile operational records, investigate discrepancies and identify cases requiring follow-up.</li>
-          <li>Prepared reports for senior stakeholders and worked with operational teams to improve data collection and reporting.</li>
-        </ul>
-      </article>
-      <div class="grid">
-        <article>
-          <h3>Family Support Worker / Assessment Worker</h3>
-          <p class="meta">Blue Springs Social Care Ltd · Sep – Nov 2026</p>
-          <p>Checked information in PASS, maintained time-stamped records and prepared handovers for colleagues.</p>
-        </article>
-        <article>
-          <h3>Youth Worker / Ministry Experience Scheme Intern</h3>
-          <p class="meta">North Wellingborough Anglican Church · Sep 2025 – Aug 2026</p>
-          <p>Maintained attendance and engagement records for weekly activities involving 15–20 young people.</p>
-        </article>
-      </div>
-    </section>
-    <section class="section" id="skills">
-      <h2>Technical skills</h2>
-      <div class="grid">
-        <article><h3>SQL</h3><p>Operational record reconciliation and discrepancy investigation.</p></article>
-        <article><h3>Microsoft Excel</h3><p>PivotTables, Power Query and data validation.</p></article>
-        <article><h3>Reporting</h3><p>Operational reports, stakeholder communication and documentation for follow-up.</p></article>
-      </div>
-    </section>
-    <section class="section" id="education">
-      <h2>Education</h2>
-      <div class="grid">
-        <article><h3>MSc Data Analytics · Distinction</h3><p>London Metropolitan University · 2022–2023</p></article>
-        <article><h3>BSc (Hons) Business Information Systems · 2:1</h3><p>Canterbury Christ Church University · 2019–2022</p></article>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap section" id="contact">
-    <h2>Contact</h2>
-    <p>Full right to work in the UK without sponsorship.</p>
-    <div class="actions">
-      <a href="mailto:chiazokamalozie@gmail.com">Email Chiazokam</a>
-      <a href="https://github.com/chiazokamalozie">GitHub profile</a>
-    </div>
-  </footer>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="./">Chiazokam Alozie</a><div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
+<main class="wrap" id="main">
+<section class="hero" aria-labelledby="heading">
+<div>
+<p class="mono eyebrow">Open to data analyst roles · Wellingborough, UK</p>
+<h1 id="heading">Data analytics <em>in practice</em></h1>
+<p class="lead">I use SQL and Excel to reconcile operational records and investigate discrepancies. My projects show how I turn datasets into reports, dashboards and models.</p>
+<div class="actions"><a class="button" href="#projects">Explore projects</a><a href="./Chiazokam-Alozie-Data-Analytics-CV.docx" download>Download Data Analytics CV ↓</a></div>
+</div>
+<figure class="chart" aria-labelledby="chart-title" aria-describedby="chart-note">
+<p class="mono">Customs cargo risk project</p>
+<h2 id="chart-title">Shipments by transport mode</h2>
+<div class="toggle" role="group" aria-label="Chart measure" hidden><button type="button" data-metric="count" aria-pressed="true">Shipment count</button><button type="button" data-metric="mean" aria-pressed="false">Mean risk score</button></div>
+<div id="chart-values" aria-live="polite"><div class="bar-row" data-count="2097" data-mean="41.6"><span>Sea</span><div class="track" aria-hidden="true"><div class="fill" style="--width:100.00%"></div></div><output>2,097</output></div>
+<div class="bar-row" data-count="588" data-mean="41.9"><span>Air</span><div class="track" aria-hidden="true"><div class="fill" style="--width:28.04%"></div></div><output>588</output></div>
+<div class="bar-row" data-count="315" data-mean="41.4"><span>Land</span><div class="track" aria-hidden="true"><div class="fill" style="--width:15.02%"></div></div><output>315</output></div></div>
+<figcaption id="chart-note">3,000 synthetic shipments. Mean scores describe this demo dataset. <a href="https://github.com/chiazokamalozie/PROJECTS/blob/main/ai-data-analytics-project-roadmap/synthetic_customs_shipments.csv">Source dataset</a></figcaption>
+</figure>
+</section>
+<section class="section" id="projects"><h2>Selected projects</h2><div class="cases"><article class="case featured">
+<div class="tools">Python · pandas · Streamlit</div><h3>Customs cargo risk</h3><p class="question">How can an analyst explore shipment risk and changes in import duties?</p><p>Built a prototype dashboard with country and shipment filters, risk summaries and duty trend comparisons. Shipment data in the demo is synthetic.</p><a href="https://github.com/chiazokamalozie/PROJECTS/tree/main/ai-data-analytics-project-roadmap">View dashboard code <span aria-hidden="true">↗</span></a></article>
+<article class="case">
+<div class="tools">R · ggplot2</div><h3>Customer spending</h3><p class="question">How does spending vary across a retail customer base?</p><p>Checked data quality, visualised spending distributions and explored how spending scores relate to income and customer characteristics.</p><a href="https://github.com/chiazokamalozie/PROJECTS/blob/main/DATA%20ANALYSIS/Customer%20Spending/Analysing%20Customer%20Spending.R">Read the R analysis <span aria-hidden="true">↗</span></a></article>
+<article class="case">
+<div class="tools">Python · Power BI</div><h3>Cyber data breaches</h3><p class="question">What patterns appear in historical breach data?</p><p>Explored a breach dataset in a Python notebook and built a Power BI report to communicate patterns.</p><a href="https://github.com/chiazokamalozie/PROJECTS/tree/main/DATA%20ANALYSIS/CYBER%20DATA%20BREACHES">View notebook and Power BI report <span aria-hidden="true">↗</span></a></article>
+<article class="case">
+<div class="tools">Python · scikit-learn · Plotly</div><h3>Telco customer churn</h3><p class="question">Which customer attributes matter to a churn model?</p><p>Cleaned and encoded telco data, built a random forest prototype and used a feature-importance chart to explain the model.</p><a href="https://github.com/chiazokamalozie/PROJECTS/tree/main/DATA-SCIENCE/Customer-churn">View model and app <span aria-hidden="true">↗</span></a></article>
+<article class="case">
+<div class="tools">Python · pandas · scikit-learn</div><h3>Stop and search</h3><p class="question">How do recorded stop-and-search outcomes vary?</p><p>Used a public-sector dataset to explore recorded outcomes and experiment with classification and clustering methods.</p><a href="https://github.com/chiazokamalozie/PROJECTS/blob/main/DATA%20ANALYSIS/Stop%20And%20Search/Stop%20And%20Searxh%20Analysis.ipynb">Read the notebook <span aria-hidden="true">↗</span></a></article></div></section>
+<section class="section" id="experience"><h2>Experience and education</h2><div class="experience">
+<article><h3>Risk Manager</h3><p>Nigeria Customs Service, Abuja · Aug 2023 – Aug 2024</p><p>Reconciled operational records with SQL and Excel, investigated discrepancies and prepared reports for senior stakeholders.</p><p>Excel skills include PivotTables and Power Query.</p></article>
+<article><h3>MSc Data Analytics</h3><p>Distinction · London Metropolitan University · 2022–2023</p><p>BSc (Hons) Business Information Systems, 2:1 · Canterbury Christ Church University · 2019–2022</p></article>
+</div></section>
+</main>
+<footer class="wrap section" id="contact"><h2>Contact</h2><p>Full right to work in the UK without sponsorship.</p><div class="actions"><a href="mailto:chiazokamalozie@gmail.com">Email Chiazokam</a><a href="https://github.com/chiazokamalozie">GitHub profile</a></div></footer>
+<script>
+const controls = document.querySelector('.toggle');
+const values = [...document.querySelectorAll('.bar-row')];
+const buttons = [...controls.querySelectorAll('button')];
+const title = document.getElementById('chart-title');
+const format = new Intl.NumberFormat('en-GB');
+controls.removeAttribute('hidden');
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    const metric = button.dataset.metric;
+    const maximum = metric === 'mean' ? 100 : Math.max(...values.map(row => Number(row.dataset.count)));
+    title.textContent = metric === 'count' ? 'Shipments by transport mode' : 'Mean risk score by transport mode';
+    for (const row of values) {
+      const value = Number(row.dataset[metric]);
+      row.querySelector('.fill').style.setProperty('--width', (100 * value / maximum) + '%');
+      row.querySelector('output').textContent = metric === 'count' ? format.format(value) : value.toFixed(1);
+    }
+    for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
+  });
+}
+</script>
 </body>
 </html>
 
