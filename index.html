@@ -32,18 +32,18 @@ h2{font-size:clamp(2rem,5.5vw,4.4rem);margin-bottom:1.25rem}h3{font-size:clamp(1
 .skip{position:absolute;top:.5rem;left:.5rem;background:white;padding:.5rem;transform:translateY(-200%)}.skip:focus{transform:none}
 @media(max-width:760px){.hero,.cases,.experience{grid-template-columns:1fr}.hero{gap:2.5rem}.wrap{width:calc(100% - 2rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fill{transition:none}}
-</style>
+.labs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.lab{padding:clamp(1rem,3vw,2rem);border-radius:.75rem;background:#e9e0ff;display:grid;align-content:start;gap:1rem}.lab:nth-child(2){background:#e8edd5}.lab select{font:inherit;padding:.2rem .4rem;margin-left:.4rem}.lab table{width:100%;border-collapse:collapse;font-size:.85rem}.lab th,.lab td{padding:.42rem .15rem;border-bottom:1px solid #a19abb;text-align:left}.lab td{font-variant-numeric:tabular-nums}.lab details p{margin-top:.5rem}.lab summary{cursor:pointer;font-weight:700}@media(max-width:760px){.labs{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="./">Chiazokam Alozie</a><div class="links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="./">Chiazokam Alozie</a><div class="links"><a href="#case-studies">Case studies</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
 <main class="wrap" id="main">
 <section class="hero" aria-labelledby="heading">
 <div>
 <p class="mono eyebrow">Open to data analyst roles · Wellingborough, UK</p>
 <h1 id="heading">Data analytics <em>in practice</em></h1>
 <p class="lead">I use SQL and Excel to reconcile operational records and investigate discrepancies. My projects show how I turn datasets into reports, dashboards and models.</p>
-<div class="actions"><a class="button" href="#projects">Explore projects</a><a href="./Chiazokam-Alozie-Data-Analytics-CV.docx" download>Download Data Analytics CV ↓</a></div>
+<div class="actions"><a class="button" href="#case-studies">Explore case studies</a><a href="./Chiazokam-Alozie-Data-Analytics-CV.docx" download>Download Data Analytics CV ↓</a></div>
 </div>
 <figure class="chart" aria-labelledby="chart-title" aria-describedby="chart-note">
 <p class="mono">Customs cargo risk project</p>
@@ -55,7 +55,22 @@ h2{font-size:clamp(2rem,5.5vw,4.4rem);margin-bottom:1.25rem}h3{font-size:clamp(1
 <figcaption id="chart-note">3,000 synthetic shipments. Mean scores describe this demo dataset. <a href="https://github.com/chiazokamalozie/PROJECTS/blob/main/ai-data-analytics-project-roadmap/synthetic_customs_shipments.csv">Source dataset</a></figcaption>
 </figure>
 </section>
-<section class="section" id="projects"><h2>Selected projects</h2><div class="cases"><article class="case featured">
+<section class="section" id="case-studies"><h2>Interactive case studies</h2><div class="labs">
+<article class="lab"><p class="tools">Customs cargo risk · Capacity planning</p><h3>How many shipments can a team review?</h3>
+<p>Replay the synthetic shipment history with a daily review limit. See how many shipments a score-ranked queue would review and how many priority shipments it would miss.</p>
+<label for="capacity">Review slots per day <select id="capacity"><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="5">5</option><option value="10">10</option></select></label>
+<table aria-label="Simulated review outcomes"><tbody id="capacity-results" aria-live="polite">
+<tr><th scope="row">Shipments reviewed</th><td>2598</td></tr>
+<tr><th scope="row">Priority shipments reviewed</th><td>6 of 6</td></tr>
+<tr><th scope="row">Days with more shipments than slots</th><td>249 of 1204</td></tr></tbody></table>
+<p><strong>What the replay shows.</strong> Even one slot per day covers all six shipments above the priority threshold. Extra slots increase overall coverage in this sample.</p><details><summary>Method and limitations</summary><p>Ranked each day's shipments by the supplied synthetic risk score. For this scenario, priority means scoring 60 or higher. The daily limit resets each day and unreviewed shipments do not carry forward. The results describe review workload in a simulated dataset.</p></details>
+<a href="https://github.com/chiazokamalozie/PROJECTS/blob/main/ai-data-analytics-project-roadmap/synthetic_customs_shipments.csv">Inspect the synthetic source data ↗</a></article>
+<article class="lab"><p class="tools">Customer spending · Segmentation</p><h3>Does higher income mean a higher spending score?</h3>
+<p>Compare average spending scores across four income bands. The intervals show uncertainty in each estimated average.</p>
+<table aria-label="Average spending scores by income band"><thead><tr><th scope="col">Income band</th><th scope="col">Customers</th><th scope="col">Mean</th><th scope="col">95% interval</th></tr></thead><tbody><tr><th scope="row">Lowest</th><td>500</td><td>50.2</td><td>47.7–52.5</td></tr><tr><th scope="row">Lower-middle</th><td>500</td><td>49.4</td><td>47.1–51.8</td></tr><tr><th scope="row">Upper-middle</th><td>500</td><td>53.5</td><td>51.0–56.0</td></tr><tr><th scope="row">Highest</th><td>500</td><td>50.8</td><td>48.5–53.1</td></tr></tbody></table>
+<p><strong>What the comparison shows.</strong> Average scores do not rise steadily with income. The upper-middle band has the highest observed mean, and the intervals overlap.</p><details><summary>Method and limitations</summary><p>Kept 2,000 records with an ID and numeric income and spending scores. Split annual income at 74,467, 109,895, 149,092, keeping ties together. Used 2,000 seeded bootstrap samples per band to estimate percentile intervals. The spending score is a supplied index. The comparison describes associations in this dataset.</p></details>
+<a href="https://github.com/chiazokamalozie/PROJECTS/blob/main/DATA%20ANALYSIS/Customer%20Spending/Customers_Data_MA7007_CW.csv">Inspect the retail source data ↗</a></article>
+</div></section><section class="section" id="projects"><h2>Selected projects</h2><div class="cases"><article class="case featured">
 <div class="tools">Python · pandas · Streamlit</div><h3>Customs cargo risk</h3><p class="question">How can an analyst explore shipment risk and changes in import duties?</p><p>Built a prototype dashboard with country and shipment filters, risk summaries and duty trend comparisons. Shipment data in the demo is synthetic.</p><a href="https://github.com/chiazokamalozie/PROJECTS/tree/main/ai-data-analytics-project-roadmap">View dashboard code <span aria-hidden="true">↗</span></a></article>
 <article class="case">
 <div class="tools">R · ggplot2</div><h3>Customer spending</h3><p class="question">How does spending vary across a retail customer base?</p><p>Checked data quality, visualised spending distributions and explored how spending scores relate to income and customer characteristics.</p><a href="https://github.com/chiazokamalozie/PROJECTS/blob/main/DATA%20ANALYSIS/Customer%20Spending/Analysing%20Customer%20Spending.R">Read the R analysis <span aria-hidden="true">↗</span></a></article>
@@ -91,7 +106,19 @@ for (const button of buttons) {
     for (const option of buttons) option.setAttribute('aria-pressed', String(option === button));
   });
 }
+
+const capacityScenarios = [[1,1204,6,864],[2,2068,6,530],[3,2598,6,249],[5,2953,6,36],[10,3000,6,0]];
+const capacityInput = document.getElementById('capacity');
+const capacityCells = document.querySelectorAll('#capacity-results td');
+capacityInput.addEventListener('change', () => {
+  const [, reviewed, priority, overLimit] = capacityScenarios.find(([slots]) => slots === Number(capacityInput.value));
+  capacityCells[0].textContent = reviewed.toLocaleString('en-GB');
+  capacityCells[1].textContent = priority + ' of 6';
+  capacityCells[2].textContent = overLimit + ' of 1204';
+});
 </script>
 </body>
 </html>
+
+
 
