@@ -1,14 +1,107 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/portfolio/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>chiazokamalozieportfolio</title>
-    <script type="module" crossorigin src="/portfolio/assets/index-BCu3kOEF.js"></script>
-    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-DS_f-vlo.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chiazokam Alozie, MSc Data Analytics (Distinction). SQL, Excel, data quality and operational reporting. Based in Wellingborough, UK.">
+  <title>Chiazokam Alozie | Data Analytics Portfolio</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0c1423; --panel:#131f32; --line:#2e3b50; --text:#f4f6fb; --muted:#b6c3d6; --accent:#ffcc70; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:1rem/1.6 system-ui,sans-serif; color:var(--text); background:var(--bg); }
+    a { color:var(--accent); text-underline-offset:.2em; }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
+    .wrap { width:min(66rem, calc(100% - 2.5rem)); margin-inline:auto; }
+    header { border-bottom:1px solid var(--line); }
+    nav, .actions { display:flex; align-items:center; flex-wrap:wrap; gap:1rem 1.5rem; }
+    nav { justify-content:space-between; padding-block:1.2rem; }
+    nav a { text-decoration:none; }
+    .name { color:var(--text); font-weight:750; }
+    .hero { padding:clamp(3rem, 9vw, 7rem) 0 clamp(3rem, 7vw, 5rem); }
+    .eyebrow, .meta { color:var(--accent); }
+    h1,h2,h3,p { margin:0; }
+    h1 { font-size:clamp(2.65rem, 8vw, 5.75rem); letter-spacing:-.06em; line-height:1.02; margin:.5rem 0 1.25rem; }
+    h2 { font-size:clamp(1.65rem, 4vw, 2.25rem); letter-spacing:-.035em; margin-bottom:1.2rem; line-height:1.2; }
+    h3 { font-size:1.16rem; line-height:1.3; }
+    .lead { max-width:41rem; font-size:clamp(1.08rem, 2vw, 1.3rem); color:var(--muted); }
+    .actions { margin-top:1.6rem; }
+    .button { background:var(--accent); color:#182030; padding:.75rem 1.12rem; border-radius:.45rem; font-weight:750; text-decoration:none; }
+    .button:hover { background:#ffdb98; }
+    .section { border-top:1px solid var(--line); padding-block:clamp(2.1rem, 5vw, 3.6rem); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; }
+    article { min-width:0; background:var(--panel); padding:1.3rem; border:1px solid var(--line); border-radius:.6rem; }
+    article p { color:var(--muted); margin-top:.5rem; }
+    article .meta { font-size:.92rem; }
+    .featured { margin-bottom:1rem; border-left:3px solid var(--accent); }
+    .featured ul { color:var(--muted); margin:.8rem 0 0; padding-left:1.3rem; }
+    .featured li + li { margin-top:.4rem; }
+    footer p { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="name" href="./">Chiazokam Alozie</a>
+      <div><a href="#experience">Experience</a> · <a href="#skills">Skills</a> · <a href="#contact">Contact</a></div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="intro">
+      <p class="eyebrow">Open to data analyst roles · Wellingborough, UK</p>
+      <h1 id="intro">Data Analytics Portfolio</h1>
+      <p class="lead">I use SQL and Excel to reconcile operational records, investigate discrepancies and report findings to stakeholders. I hold an MSc in Data Analytics with Distinction.</p>
+      <div class="actions">
+        <a class="button" href="./Chiazokam-Alozie-Data-Analytics-CV.docx" download>Download Data Analytics CV</a>
+        <a href="#experience">View experience</a>
+      </div>
+    </section>
+    <section class="section" id="experience">
+      <h2>Analytics experience</h2>
+      <article class="featured">
+        <h3>Risk Manager</h3>
+        <p class="meta">Nigeria Customs Service, Abuja · Aug 2023 – Aug 2024</p>
+        <ul>
+          <li>Used SQL and Excel to reconcile operational records, investigate discrepancies and identify cases requiring follow-up.</li>
+          <li>Prepared reports for senior stakeholders and worked with operational teams to improve data collection and reporting.</li>
+        </ul>
+      </article>
+      <div class="grid">
+        <article>
+          <h3>Family Support Worker / Assessment Worker</h3>
+          <p class="meta">Blue Springs Social Care Ltd · Sep – Nov 2026</p>
+          <p>Checked information in PASS, maintained time-stamped records and prepared handovers for colleagues.</p>
+        </article>
+        <article>
+          <h3>Youth Worker / Ministry Experience Scheme Intern</h3>
+          <p class="meta">North Wellingborough Anglican Church · Sep 2025 – Aug 2026</p>
+          <p>Maintained attendance and engagement records for weekly activities involving 15–20 young people.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="skills">
+      <h2>Technical skills</h2>
+      <div class="grid">
+        <article><h3>SQL</h3><p>Operational record reconciliation and discrepancy investigation.</p></article>
+        <article><h3>Microsoft Excel</h3><p>PivotTables, Power Query and data validation.</p></article>
+        <article><h3>Reporting</h3><p>Operational reports, stakeholder communication and documentation for follow-up.</p></article>
+      </div>
+    </section>
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <div class="grid">
+        <article><h3>MSc Data Analytics · Distinction</h3><p>London Metropolitan University · 2022–2023</p></article>
+        <article><h3>BSc (Hons) Business Information Systems · 2:1</h3><p>Canterbury Christ Church University · 2019–2022</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap section" id="contact">
+    <h2>Contact</h2>
+    <p>Full right to work in the UK without sponsorship.</p>
+    <div class="actions">
+      <a href="mailto:chiazokamalozie@gmail.com">Email Chiazokam</a>
+      <a href="https://github.com/chiazokamalozie">GitHub profile</a>
+    </div>
+  </footer>
+</body>
 </html>
+
